@@ -25,9 +25,12 @@ class BukuTamuController extends Controller
             'divisi' => 'required',
             'penerima_tamu' => 'required|string',
             'keperluan' => 'required|string',
+            'nopol_kendaraan' => 'required|string',
             'nama' => 'required|string',
             'jabatan' => 'required|string',
+            'no_hp' => 'required|string',
             'instansi' => 'required|string',
+            'bidang_usaha' => 'required|string',
             'jumlah_tamu' => 'required|integer|min:1',
         ]);
 
@@ -64,7 +67,7 @@ class BukuTamuController extends Controller
             'penerima_tamu' => $request->penerima_tamu,
             'nopol_kendaraan' => $request->nopol_kendaraan,
             'bidang_usaha' => $request->bidang_usaha,
-            'status_tamu' => $request->status_tamu,
+            // 'status_tamu' => $request->status_tamu,
             'id_divisi' => $request->divisi,
             'id_status' => $request->status,
             'keperluan' => $request->keperluan,

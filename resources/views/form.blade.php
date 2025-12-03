@@ -100,14 +100,36 @@
         {{-- <h2>📝 Form Buku Tamu</h2> --}}
         {{-- <h2>Buku Tamu <br>Mitratani Dua Tujuh</h2> --}}
 
-        <div
+        {{-- <div
             style="display: flex; align-items: center; justify-content: center; gap: 15px; margin-bottom: 20px; text-align: center;">
             <img src="{{ asset('images/logo-company.png') }}" alt="Logo" style="width: 60px; height: auto;">
 
             <h2 style="margin: 0; line-height: 1.2;">
                 Buku Tamu <br>Mitratani Dua Tujuh
             </h2>
+        </div> --}}
+
+        <div
+            style="
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    margin-bottom: 25px;
+">
+
+            <!-- Logo Danantara (KIRI) -->
+            <img src="{{ asset('images/logo-danantara.png') }}" alt="Logo Danantara"
+                style="width: 125px; height: auto;">
+
+            <!-- Judul (TENGAH) -->
+            <h2 style="margin: 0; text-align: center; flex: 1;">
+                Buku Tamu Mitratani Dua Tujuh
+            </h2>
+
+            <!-- Logo Company (KANAN) -->
+            <img src="{{ asset('images/logo-company.png') }}" alt="Logo Company" style="width: 100px; height: auto;">
         </div>
+
 
 
 
@@ -191,7 +213,7 @@
 
                 <div class="form-group">
                     <label>Nopol Kendaraan:</label>
-                    <input type="text" name="nopol_kendaraan" placeholder="Contoh: B 1234 ABC">
+                    <input type="text" name="nopol_kendaraan" placeholder="Contoh: B 1234 ABC" required>
                 </div>
             </fieldset>
 
@@ -221,7 +243,7 @@
 
                 <div class="form-group">
                     <label>Bidang Usaha:</label>
-                    <input type="text" name="bidang_usaha">
+                    <input type="text" name="bidang_usaha" required>
                 </div>
 
                 <div class="form-group">
@@ -253,7 +275,8 @@
 
                 <div style="margin-bottom: 10px;">
                     <label style="font-weight: bold; cursor:pointer;">
-                        <input type="checkbox" id="cek_persetujuan" style="transform: scale(1.3); margin-right: 8px;">
+                        <input type="checkbox" id="cek_persetujuan" style="transform: scale(1.3); margin-right: 8px;"
+                            required>
                         Saya telah membaca dan menyetujui peraturan tamu
                     </label>
                 </div>
@@ -337,7 +360,7 @@
 
         <div style="text-align: center; margin-top: 20px;">
             <a href="/admin/login" style="color: #333; text-decoration: none; font-weight: 600; font-size: 14px;">
-                Apaka anda karyawan ? Login
+                Apakah anda karyawan ? Login
             </a>
         </div>
 
